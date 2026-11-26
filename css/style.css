@@ -72,7 +72,7 @@ footer {
 }
 
 /* =========================================
-   4. POSICIONAMIENTO (Etiqueta sobre foto)
+   4. POSICIONAMIENTO 
    ========================================= */
 .contenedor-hero {
     position: relative;
@@ -87,7 +87,7 @@ footer {
 }
 
 /* =========================================
-   5. FLEXBOX PROPIO (Cifras Destacadas)
+   5. FLEXBOX PROPIO 
    ========================================= */
 .caja-flex {
     display: flex;
@@ -112,7 +112,7 @@ footer {
 }
 
 /* =========================================
-   6. LISTA DE DEFINICIÓN <dl>
+   6. LISTA DE DEFINICIÓN 
    ========================================= */
 .lista-datos {
     background-color: var(--color-tarjeta);
@@ -133,7 +133,7 @@ footer {
 }
 
 /* =========================================
-   7. MODO OSCURO (Para JavaScript)
+   7. MODO OSCURO
    ========================================= */
 body.oscuro {
     background-color: #121619;
@@ -141,6 +141,7 @@ body.oscuro {
 }
 
 body.oscuro h1,
+body.oscuro h2,
 body.oscuro h3,
 body.oscuro .item-flex strong,
 body.oscuro .lista-datos dt {
@@ -151,7 +152,8 @@ body.oscuro .item-flex,
 body.oscuro .lista-datos,
 body.oscuro .card,
 body.oscuro .accordion-item,
-body.oscuro .accordion-button {
+body.oscuro .accordion-button
+body.oscuro #info-extra {
     background-color: #1E252B;
     color: #F1F5F9;
     border-color: #334155;
