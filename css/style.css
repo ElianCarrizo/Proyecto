@@ -156,3 +156,10 @@ body.oscuro .accordion-button {
     color: #F1F5F9;
     border-color: #334155;
 }
+body.oscuro .table {
+    --bs-table-bg: #1E252B;
+    --bs-table-striped-bg: #263038;
+    --bs-table-color: #F1F5F9;
+    --bs-table-striped-color: #F1F5F9;
+    border-color: #334155;
+}

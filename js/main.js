@@ -28,16 +28,3 @@ btnVerMas.addEventListener("click", () => {
         btnVerMas.textContent = "Ocultar información";
     }
 });
-
-// =========================================
-// 3. BOTÓN VOLVER ARRIBA
-// =========================================
-const btnArriba = document.getElementById("btn-arriba");
-
-window.addEventListener("scroll", () => {
-    btnArriba.classList.toggle("d-none", window.scrollY < 300);
-});
-
-btnArriba.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-});
