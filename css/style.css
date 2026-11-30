@@ -164,4 +164,33 @@ body.oscuro .table {
     --bs-table-color: #F1F5F9;
     --bs-table-striped-color: #F1F5F9;
     border-color: #334155;
+}/* =========================================
+8. TARJETA GIRATORIA CON JS (lugares.html)
+   ========================================= */
+.tarjeta-giratoria {
+    cursor: pointer;
+    transition: transform 0.5s ease;
+    transform-style: preserve-3d;
+}
+
+.tarjeta-giratoria.girada {
+    transform: rotateY(180deg);
+}
+
+/* Mantiene el texto legible cuando la tarjeta está dada vuelta */
+.tarjeta-giratoria.girada .cara-frente,
+.tarjeta-giratoria.girada .cara-dorso {
+    transform: rotateY(180deg);
+}
+
+.tarjeta-giratoria .cara-dorso {
+    display: none;
+}
+
+.tarjeta-giratoria.girada .cara-frente {
+    display: none;
+}
+
+.tarjeta-giratoria.girada .cara-dorso {
+    display: block;
 }
